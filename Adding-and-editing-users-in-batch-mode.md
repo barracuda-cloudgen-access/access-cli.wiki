@@ -14,13 +14,13 @@ The expected fields for each format are as follows:
 
 | JSON field name | JSON type | CSV field name | Example | Description | Mandatory
 | --- | --- | --- | --- | --- | --- |
-| `id` | integer | `ID` | `123` | ID of the user to edit. **Used only when editing** | When editing
+| `id` | integer | `ID` | `123` | ID of the user to edit.<br>**Used only when editing** | When editing
 | `name` | string | `Name` | `John Doe` | Name of the user | When adding
 | `email` | string | `Email` | `john@example.com` | Email address of the user | No
 | `phone_number` | string | `PhoneNumber` | `1234567890` | Phone number of the user | No
 | `group_ids` | integer array | `GroupIds` | `[12,56]` | User group IDs. In CSV, surround by quotes | No
 | `enabled` | boolean | `Enabled` | `true` | Whether the user is enabled | No
-| `send_email_invitation` | boolean | `SendEmailInvitation` | `false` | Whether to send an email invitation. **Used only when adding** | No
+| `send_email`<br>`_invitation` | boolean | `SendEmail`<br>`Invitation` | `false` | Whether to send an email invitation.<br>**Used only when adding** | No
 
 # File examples
 
