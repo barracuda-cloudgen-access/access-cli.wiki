@@ -36,13 +36,17 @@ When using CSV, make sure to specify the correct field order in the header, and 
 ```json
 [
     {
-        "name": "Test Resource 1", "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
-        "enabled": true, "internal_host": "www.example.com", "public_host": "www.example.com",
+        "name": "Test Resource 1",
+        "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
+        "enabled": true, "internal_host": "www.example.com",
+        "public_host": "www.example.com",
         "ports": ["80:80"], "notes": "batch created"        
     },
     {
-        "name": "Test Resource 2", "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
-        "enabled": true, "internal_host": "another.example.com", "public_host": "another.example.com",
+        "name": "Test Resource 2",
+        "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
+        "enabled": true, "internal_host": "another.example.com",
+        "public_host": "another.example.com",
         "ports": ["80:80", "443:443"], "notes": "batch created"
     }
 ]
@@ -68,15 +72,19 @@ Test Resource 2,another.example.com,another.example.com,"[\"80:80\", \"443:443\"
 [
     {
         "id": "155cbd52-4e39-4a16-9f59-0cf92f23cf2a",
-        "name": "Test Resource 1", "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
-        "enabled": true, "internal_host": "www.example.com", "public_host": "www.example.com",
-        "ports": ["80:80"], "notes": "batch edited"        
+        "name": "Test Resource 1",
+        "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
+        "enabled": true, "internal_host": "www.example.com",
+        "public_host": "www.example.com", "ports": ["80:80"],
+        "notes": "batch edited"        
     },
     {
         "id": "c665a0f3-7474-416b-826d-9f626e9bc18f",
-        "name": "Test Resource 2", "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
-        "enabled": true, "internal_host": "another.example.com", "public_host": "another.example.com",
-        "ports": ["80:80", "8000:8000"], "notes": "batch edited"
+        "name": "Test Resource 2",
+        "access_proxy_id": "609e83f9-8004-4ef0-a3d4-b4c32ba3db4b",
+        "enabled": true, "internal_host": "another.example.com",
+        "public_host": "another.example.com", "ports": ["80:80", "8000:8000"],
+        "notes": "batch edited"
     }
 ]
 ```
