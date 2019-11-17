@@ -6,7 +6,7 @@ JSON files should contain an array of objects, each containing the fields for ea
 CSV files should be comma-separated.
 They must contain a header, specifying the fields and their order, followed by the records (one per line).
 
-When editing resources, fields that should remain unchanged must not be specified.
+When editing resources, unspecified non-mandatory fields remain unchanged.
 
 # Fields
 
