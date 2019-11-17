@@ -63,12 +63,12 @@ Another Proxy,EU-Central,phost2.example.com,9001
     {
         "id": "1a012898-64a4-49bd-81cf-f240811bc5a7",
         "name": "One Proxy", "location": "US-East",
-        "host": "phost1.example.com", "port": "9000"
+        "host": "phost1.example.com", "port": 9000
     },
     {
         "id": "bd7b5ec9-30ba-4e18-9513-a58f7d156096",
         "name": "Different Proxy", "location": "EU-Central",
-        "host": "newproxy.example.com", "port": "10100"
+        "host": "newproxy.example.com", "port": 10100
     }
 ]
 ```
