@@ -1,4 +1,4 @@
-By default, fyde-cli communicates with the Management Console (MC) endpoint `enterprise.fyde.com`. You can obtain the current endpoint using the endpoint command:
+By default, fyde-cli communicates with the Management Console (MC) endpoint `enterprise.fyde.com`. You can obtain the current endpoint using `endpoint`:
 
 ```
 $ fyde-cli endpoint
