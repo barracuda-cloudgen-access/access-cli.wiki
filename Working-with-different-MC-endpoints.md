@@ -16,9 +16,9 @@ $ fyde-cli endpoint set fydeconsole.example.com
 Endpoint changed. Credentials cleared, please login again using `fyde-cli login`
 ```
 
-The endpoint is saved in the authentication settings file, therefore, when you [switch between authentication files](https://github.com/fyde/fyde-cli/wiki/Working-with-authentication-files), the correct endpoint for the credentials is used automatically.
+The endpoint is saved in the authentication settings file, therefore, when you [switch between credentials files](https://github.com/fyde/fyde-cli/wiki/Working-with-credentials-files), the correct endpoint for the credentials is used automatically.
 
-As indicated by the message shown, when the endpoint is set, credentials are cleared from the current authentication file.
+As indicated by the message shown, when the endpoint is set, credentials are cleared from the current credentials file.
 
 # Advanced endpoint settings
 
