@@ -17,7 +17,26 @@ The expected fields for each format are as follows:
 | `id` | integer | `ID` | `123` | ID of the policy to edit.<br>**Used only when editing** | When editing
 | `name` | string | `Name` | `Allow QA` | Name of the policy | When adding
 | `access_resource_ids` | string array | `AccessResourceIds` | `["2a70f6e3-879d-462d-a14f-c58ccf048b9a"]` | Resource IDs of the policy | No
-| `group_ids` | integer array | `GroupIds` | `[45,78]` | IDs of the groups affected by this policy | No
+| `conditions` | object | _Unsupported_ |  | See below | No
+
+## `conditions`
+
+To enable RBAC for this policy, include a `conditions` object as follows:
+
+```json
+"conditions": {
+    "rbac": {
+        "enabled": true,
+        "group_ids": [28, 29, 30],
+        "user_ids": [247, 45, 46]
+    }
+}
+```
+
+`group_ids` and `user_ids` can be empty arrays.
+If both are empty arrays, the policy will deny access to all users and groups.
+
+Specifying RBAC settings is not supported when using the CSV format.
 
 # File examples
 
@@ -31,11 +50,18 @@ When using CSV, make sure to specify the correct field order in the header, and 
 ```json
 [
     {
-        "name": "Allow QA", "group_ids": [90],
-        "access_resource_ids": ["2a70f6e3-879d-462d-a14f-c58ccf048b9a"]
+        "name": "Allow QA",
+        "access_resource_ids": ["2a70f6e3-879d-462d-a14f-c58ccf048b9a"],
+        "conditions": {
+            "rbac": {
+               "enabled": true,
+               "group_ids": [33],
+               "user_ids": []
+            }
+        }
     },
     {
-        "name": "Example policy", "group_ids": [55]
+        "name": "Example policy"
     }
 ]
 ```
@@ -45,9 +71,9 @@ When using CSV, make sure to specify the correct field order in the header, and 
 ### CSV
 
 ```
-Name,AccessResourceIds,GroupIds
-Allow QA,[90],["2a70f6e3-879d-462d-a14f-c58ccf048b9a"]
-Example policy,[55],[]
+Name,AccessResourceIds
+Allow QA,[90]
+Example policy,[55]
 ```
 
 `$ fyde-cli policies add --from-file=example.csv --file-format=csv`
@@ -59,11 +85,11 @@ Example policy,[55],[]
 ```json
 [
     {
-        "id": 890, "name": "Allow QA and Marketing", "group_ids": [90,96],
+        "id": 890, "name": "Allow QA and Marketing",
         "access_resource_ids": ["2a70f6e3-879d-462d-a14f-c58ccf048b9a"]
     },
     {
-        "id": 893, "name": "Example policy", "group_ids": [55],
+        "id": 893, "name": "Example policy",
         "access_resource_ids": ["f613d08e-4899-4330-9963-267361f09a16"]
     }
 ]
@@ -74,9 +100,9 @@ Example policy,[55],[]
 ### CSV
 
 ```
-ID,Name,AccessResourceIds,GroupIds
-890,Allow QA and Marketing,["2a70f6e3-879d-462d-a14f-c58ccf048b9a"],"[90,96]"
-893,Example policy,["f613d08e-4899-4330-9963-267361f09a16"],[55]
+ID,Name,AccessResourceIds
+890,Allow QA and Marketing,["2a70f6e3-879d-462d-a14f-c58ccf048b9a"]
+893,Example policy,["f613d08e-4899-4330-9963-267361f09a16"]
 ```
 
 `$ fyde-cli policies edit --from-file=example.csv --file-format=csv`
