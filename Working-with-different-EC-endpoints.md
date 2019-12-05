@@ -1,4 +1,4 @@
-By default, fyde-cli communicates with the Management Console (MC) endpoint `enterprise.fyde.com`. You can obtain the current endpoint using `endpoint`:
+By default, fyde-cli communicates with the Enterprise Console (EC) endpoint `enterprise.fyde.com`. You can obtain the current endpoint using `endpoint`:
 
 ```
 $ fyde-cli endpoint
@@ -25,7 +25,7 @@ As indicated by the message shown, when the endpoint is set, credentials are cle
 
 ## Disabling TLS certificate validation
 
-Under very specific circumstances, such as debugging certificate issues, it is possible to disable the validation of the MC TLS certificate.
+Under very specific circumstances, such as debugging certificate issues, it is possible to disable the validation of the EC TLS certificate.
 **This should only be used for development and testing.**
 
 fyde-cli will still use HTTPS, but it will accept any certificate presented by the server and any host name in that certificate.
@@ -42,7 +42,7 @@ fyde-cli will show the above warning on every run, until the endpoint is set aga
 
 ## Using HTTP instead of HTTPS
 
-Under very specific circumstances, it is possible to have fyde-cli communicate with the MC over HTTP instead of HTTPS.
+Under very specific circumstances, it is possible to have fyde-cli communicate with the EC over HTTP instead of HTTPS.
 **This should only be used for development and testing.**
 
 fyde-cli will still follow any redirects to HTTPS that the server might present.
