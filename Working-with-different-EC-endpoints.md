@@ -29,6 +29,8 @@ Experimental support for RFC 7234-compliant HTTP caching can be enabled by inclu
 
 The location of the cache can be adjusted using the [configuration file](https://github.com/fyde/fyde-cli/wiki/Configuration-file#cachepath).
 
+The cache is cleared when the endpoint is set.
+
 # Advanced endpoint settings
 
 ## Disabling TLS certificate validation
