@@ -21,6 +21,14 @@ The endpoint is saved in the authentication settings file, therefore, when you [
 
 As indicated by the message shown, when the endpoint is set, credentials are cleared from the current credentials file.
 
+# Experimental endpoint settings
+
+## Use HTTP cache
+
+Experimental support for RFC 7234-compliant HTTP caching can be enabled by including the `--experimental-use-cache` option when setting the endpoint.
+
+The location of the cache can be adjusted using the [configuration file](https://github.com/fyde/fyde-cli/wiki/Configuration-file#cachepath).
+
 # Advanced endpoint settings
 
 ## Disabling TLS certificate validation
