@@ -74,6 +74,8 @@ How many records to display on list commands, when neither `--range-start`, `--r
 
 Path for cache files.
 Currently used only if `--experimental-use-cache` is specified on `endpoint set`.
+Note that this setting does not control whether the cache is used.
+Because it basically changes an aspect of the communication with the API, that setting is actually stored in the [credentials file](https://github.com/fyde/fyde-cli/wiki/Working-with-credentials-files).
 
 **Possible values:** any valid folder path. fyde-cli will attempt creating the folder the first time it writes to cache, if it doesn't exist.
 
