@@ -2,6 +2,7 @@ Welcome to the fyde-cli wiki!
 
 - [Working with credentials files](https://github.com/fyde/fyde-cli/wiki/Working-with-credentials-files)
 - [Working with different EC endpoints](https://github.com/fyde/fyde-cli/wiki/Working-with-different-EC-endpoints)
+- [Configuration file](https://github.com/fyde/fyde-cli/wiki/Configuration-file)
 
 # Batch mode operations
 
